@@ -14,10 +14,10 @@ select,input[type=number]{background:#fff;border:1px solid #84979a;border-radius
 #sav{display:flex;align-items:center;gap:14px;font-size:14px;white-space:nowrap}#sav button{padding:7px 12px;border-radius:8px;box-shadow:inset 0 0 0 1px currentColor}#sav button.go{background:var(--gold);color:var(--fg);font-weight:650;box-shadow:none}
 .sw{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:36px}.sw input{appearance:none;width:36px;height:20px;border-radius:10px;background:#7c9296;margin:0;position:relative;flex:none;cursor:pointer}.sw input:after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s}.sw input:checked{background:#d9a514}.sw input:checked:after{left:18px}
 .troops{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px 36px;align-items:start}.troops>div>*+*{margin-top:12px}.troops #army{margin-bottom:30px}.strip{display:flex;flex-wrap:wrap;gap:8px}.best{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
-.why{color:var(--ok);font-weight:600}.tcard{position:sticky;top:0;background:var(--soft);border-radius:12px;padding:18px 20px}.tcard>*+*{margin-top:12px}.tcard h2{font-size:24px}.troop-model{display:block;width:100%;height:200px;object-fit:contain}.bar{display:grid;grid-template-columns:104px 1fr 62px;gap:10px;align-items:center;padding:3px 0}.bar i{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i:before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}.next{display:flex;gap:10px;align-items:center;width:100%;padding:6px;border-radius:8px;background:var(--bg);line-height:1.35}.next+.next{margin-top:6px}.next img{width:52px;height:56px;object-fit:contain}.next b{display:block;font-weight:600}.next small{font-size:14px;color:var(--dim)}.more{padding-top:22px;border-top:1px solid var(--line)}
+#army:empty{display:none}#army:empty+*{margin-top:0!important}.tops,.tacs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px;align-items:start}.tops h3{margin-bottom:6px}.tacs{margin-top:12px}[data-v=army] .nd[aria-current=true]{box-shadow:none}.size{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:18px 0 22px}.armies{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px;align-items:start}.armies>section>*+*{margin-top:12px}.mark{font-size:26px;font-weight:700;line-height:1.2}.mid{color:#8a5a00}.mix{display:flex;gap:2px;height:16px;border-radius:8px;overflow:hidden}.mp{background:#17323a}.ma{background:#3b8a73}.ms{background:#c98a1c}.mixkey{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:6px!important}.mixkey i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}.todo2{border-top:1px solid var(--line);padding-top:12px}.todo2 li{padding:4px 0}.you .todo2 li{display:block}.tac{padding:14px 0}.tac summary small{margin-left:14px;font-size:14px;font-weight:600}.tac summary .dim{font-weight:400}.steps{margin:12px 0 0;padding-left:22px;display:grid;gap:8px}kbd{font:600 13px/1 inherit;font-family:inherit;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:2px 6px;background:#fff;white-space:nowrap}@media(max-width:900px){.tops,.tacs{grid-template-columns:minmax(0,1fr)}.armies{grid-template-columns:minmax(0,1fr)}.tac summary small{display:block;margin-left:0}}.why{color:var(--ok);font-weight:600}.tcard{position:sticky;top:0;background:var(--soft);border-radius:12px;padding:18px 20px}.tcard>*+*{margin-top:12px}.tcard h2{font-size:24px}.troop-model{display:block;width:100%;height:200px;object-fit:contain}.bar{display:grid;grid-template-columns:104px 1fr 62px;gap:10px;align-items:center;padding:3px 0}.bar i{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i:before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}.next{display:flex;gap:10px;align-items:center;width:100%;padding:6px;border-radius:8px;background:var(--bg);line-height:1.35}.next+.next{margin-top:6px}.next img{width:52px;height:56px;object-fit:contain}.next b{display:block;font-weight:600}.next small{font-size:14px;color:var(--dim)}.more{padding-top:22px;border-top:1px solid var(--line)}
 @media(max-width:1299px){.troops{grid-template-columns:minmax(0,1fr)}.tcard{position:static}}@media(max-width:900px){#army .strip{flex-wrap:nowrap;overflow-x:auto}}
 #me{display:flex;flex-wrap:wrap;gap:2px 28px;padding:9px 20px;background:var(--soft);border-bottom:1px solid var(--line)}#me:empty{padding:0;border:0}#me .lnk{margin-left:auto}
-[data-v=wiki] #side,[data-v=wiki] #stage{display:none}.wiki-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.wiki-tools input{padding:7px 10px}.wiki-table{overflow-x:auto}.wiki-table table{max-width:920px}#page{display:grid;min-height:0}#side,#body{overflow:auto;min-height:0;min-width:0}#body{padding:28px 36px 48px}#body>*{max-width:1500px}.d p{max-width:80ch}#stage{position:relative;overflow:hidden;background:var(--sea);min-height:0}
+[data-v=wiki] #side,[data-v=wiki] #stage,[data-v=army] #side,[data-v=army] #stage{display:none}.wiki-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.wiki-tools input{padding:7px 10px}.wiki-table{overflow-x:auto}.wiki-table table{max-width:920px}#page{display:grid;min-height:0}#side,#body{overflow:auto;min-height:0;min-width:0}#body{padding:28px 36px 48px}#body>*{max-width:1500px}.d p{max-width:80ch}#stage{position:relative;overflow:hidden;background:var(--sea);min-height:0}
 [data-v=now] #page{grid-template-columns:minmax(0,1fr) 44%}[data-v=now] #side,[data-v=map] #side,[data-v=comp] #stage,[data-v=troop] #side,[data-v=troop] #stage{display:none}
 [data-v=comp] #page{grid-template-columns:390px minmax(0,1fr)}#side{border-right:1px solid var(--line);padding-bottom:28px}[data-v=map] #page{grid-template-columns:minmax(0,1fr) 400px}[data-v=map] #stage{order:-1}[data-v=map] #body{padding:24px}
 .grp{padding:22px 16px 6px}.grp>p{color:var(--dim);font-size:14px}.grp select{width:100%;margin-top:12px}.tools{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:6px;font-size:14px}.tools .lnk{padding:4px 0}
@@ -44,7 +44,7 @@ select,input[type=number]{background:#fff;border:1px solid #84979a;border-radius
 #map{display:block;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}#map.drag{cursor:grabbing}#map text{fill:var(--ink);stroke:#eef2e6;stroke-width:4px;paint-order:stroke;stroke-linejoin:round;text-anchor:middle;pointer-events:none;font-weight:600}#map [data-pl],.pin{cursor:pointer}
 #zoom{position:absolute;right:12px;top:12px;display:grid;gap:6px;justify-items:end}#zoom button{background:var(--bg);min-width:40px;height:40px;padding:0 12px;border-radius:8px;box-shadow:0 2px 8px #0004;text-align:center}
 #back{display:none}
-@media(max-width:1180px){#top{gap:14px}#nav button{padding:0 10px}#q{width:150px}[data-v=comp] #page{grid-template-columns:320px minmax(0,1fr)}#body{padding:24px 24px 40px}.cs{grid-template-columns:minmax(0,1fr) 210px;gap:0 24px}.fig img{height:380px;padding:10px 6px 0}}
+@media(max-width:1180px){#top{gap:10px}#nav button{padding:0 8px}#q{width:130px}#sav span.tm{display:none}[data-v=comp] #page{grid-template-columns:320px minmax(0,1fr)}#body{padding:24px 24px 40px}.cs{grid-template-columns:minmax(0,1fr) 210px;gap:0 24px}.fig img{height:380px;padding:10px 6px 0}}
 @media(max-width:900px){html,body{height:auto}body{display:block;overflow:visible}#top{flex-wrap:wrap;height:auto;padding:10px 16px 0;gap:6px 12px}#sav{margin-left:auto}#sav span.tm{display:none}#find{order:3;width:100%;margin:0}#q{width:100%;font-size:16px}#res{left:0;right:0;width:auto}#top{padding-bottom:10px}#nav{position:fixed;z-index:5;left:0;right:0;bottom:0;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}#nav button{flex:1;text-align:center;padding:12px 0;border-width:0 0 3px}body{padding-bottom:60px}
  #me{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:9px 16px;gap:22px}#page{display:block!important}#side,#body{overflow:visible}#side{border:0}#body,[data-v=map] #body{padding:20px 16px 40px}#stage{height:62vh}[data-v=map] #page{display:flex!important;flex-direction:column}[data-v=map] #body{width:100%}
  [data-v=comp]:not(.open) #body,.open[data-v=comp] #side{display:none}#back{display:block;padding:8px 0;margin-bottom:12px}.todo li{grid-template-columns:1fr}.todo .btn{grid-area:auto;justify-self:start;margin-top:8px}.cs{grid-template-columns:minmax(0,1fr);gap:20px}.fig{position:static;order:-1}.fig img{height:300px}.crew{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}.you li,.tip li{grid-template-columns:104px 1fr}select,input[type=number]{font-size:16px}}
@@ -146,8 +146,8 @@ const TIPS=[
 ['İki deste fırlatma baltası ya da cirit, kılıç ve hafif zırh.','Piyadenin yanından silahlarını fırlatsın, sonra kılıca geçsin.']];
 const PRESET={'Talimcili kadro':[13,11,5,6,15,8,4],'Ucuz sekizli':[2,4,5,6,8,9,11,15]};
 const KEY='warband-guide-v1';
-const S=Object.assign({sel:[...PRESET['Talimcili kadro']],cur:13,tab:'info',me:{lv:1,t:0},plan:{},v:'now',tr:90,grp:4,ttab:'info',tsort:'',cmp:39,army:{},lead:0,gl:'town',pl:null,meta:false},(()=>{try{const o=JSON.parse(localStorage.getItem(KEY))||{};if(!o.v&&!o.sel?.length)delete o.sel;return o}catch{return{}}})());
-if(!['info','grow'].includes(S.tab))S.tab='info';if(!['info','train','gear','cmp'].includes(S.ttab))S.ttab='info';
+const S=Object.assign({sel:[],cur:13,tab:'info',me:{lv:1,t:0},plan:{},v:'troop',tr:null,grp:4,ttab:'info',tsort:'class',cmp:39,army:{},lead:0,gl:'town',pl:null,meta:false},(()=>{try{const o=JSON.parse(localStorage.getItem(KEY))||{};if(!o.v&&!o.sel?.length)delete o.sel;return o}catch{return{}}})());
+if(S.v==='now')S.v='troop';if(!['info','grow'].includes(S.tab))S.tab='info';if(!['info','train','gear','cmp'].includes(S.ttab))S.ttab='info';
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const inn=i=>S.sel.includes(i),foe=i=>C.flatMap((c,j)=>C[i].hate.includes(j)||c.hate.includes(i)?[j]:[]),clash=i=>foe(i).filter(inn),nm=a=>a.map(i=>C[i].n).join(' ve ');
 /* levelling: 1 attribute + 1 skill point per level, +1 skill point per intelligence, skill cap = attribute / 3 */
@@ -275,8 +275,16 @@ function army(){const up=G.army.reduce((a,r)=>a+(r[3]||0),0),l=G.army.filter(r=>
 function tree(){const g=sorted(S.grp),ups=new Set(g.flatMap(u=>u.up)),seen=new Set,node=u=>{seen.add(u.id);const k=u.up.map(i=>RI[i]).filter(x=>x.g===u.g&&!seen.has(x.id));return `<div class="t">${tnode(u)}${k.length?`<div class="k">${k.map(node).join('')}</div>`:''}</div>`};return `<div class="tree">${g.filter(u=>!ups.has(u.id)).map(node).join('')}</div>`}
 const TOP=Object.fromEntries(['Can','Gövde zırhı','Yakın dövüş ustalığı','Yay ustalığı','Arbalet ustalığı'].map(k=>[k,Math.max(...R.map(M[k]))]));
 const bars=u=>[['Zırh','Gövde zırhı'],['Can','Can'],['Yakın dövüş','Yakın dövüş ustalığı'],['Yay','Yay ustalığı'],['Arbalet','Arbalet ustalığı']].map(([n,k])=>{const x=M[k](u)/TOP[k];return x?`<div class="bar"><span>${n}</span><i style="--w:${Math.round(x*100)}%"></i><span class="dim">${x>.85?'çok iyi':x>.65?'iyi':x>.45?'orta':'düşük'}</span></div>`:''}).join('');
+/* one strong and one weak side: the figure furthest from troops of the same kind and a similar level, else what the class itself is good or bad at */
+function brief(u){const t=!!SHOT[cls(u)],lv=u.a[4],same=q=>!!q.horse===!!u.horse&&!!SHOT[cls(q)]===t,near=POOL.filter(q=>q!==u&&same(q)&&Math.abs(q.a[4]-lv)<6),f=FIGHT.get(u),foe=FIGHT.get(TOPS[0][1][0][0]);
+ const side=[[q=>dealt(FIGHT.get(q),avg(foe.arm)),t?'atışı sert':'sert vurur',t?'atışı zayıf':'zayıf vurur'],[q=>avg(FIGHT.get(q).arm),'zırhı kalın','zırhı ince'],...(t?[[q=>FIGHT.get(q).skill,'isabeti yüksek','isabeti düşük']]:[])]
+  .map(([m,good,bad])=>[Math.log(m(u)/avg(near.map(m))),good,bad]).filter(x=>isFinite(x[0])).sort((a,b)=>b[0]-a[0]),hi=side.filter(x=>x[0]>.1).slice(0,2).map(x=>x[1]),lo=side.at(-1);
+ const spear=!u.horse&&!t&&its(u,4).length&&its(u,4).length>=its(u,2,3).length,shield=its(u,7).length;
+ const good=lv<11?`Ucuz, haftada ${wage(u)} dinar.`:(hi.length?`Dengine göre ${hi.join(', ')}. `:'')+(hi.length>1?'':u.horse?t?'At üstünde ok atar, yakalaması zordur.':'Hızlıdır, kaçanı yakalar.':t?'Düşmanı yaklaşmadan vurur.':spear?'Uzun silahıyla atlıyı karşılar.':shield?'Kalkanıyla oku karşılar.':'Yakın dövüşte işini görür.');
+ const bad=lv<11?'Acemi, güçlü düşmana karşı çabuk düşer.':lo&&lo[0]<-.1?`Dengine göre ${lo[2]}.`:u.horse?'Kuşatmada atını kullanamaz.':t?'Dibine gelen düşmana karşı zorlanır.':shield?'Yaya olduğu için atlıya yetişemez.':'Kalkanı yok, oka karşı açıkta kalır.';
+ return `<div class="brief"><p><b class="ok">Güçlü yanı:</b> ${f.hits.length?good:'Yok, savaşçı değildir.'}</p><p><b class="bad">Zayıf yanı:</b> ${bad}</p></div>`}
 function tcard(u){const n=G.own[u.id]||0,r=G.army.find(q=>q[0]===u.id);
- return `<aside class="tcard" id="tcard"><img class="troop-model" src="${D.TPIC[u.id]}" alt="${esc(u.n)}, örnek donanımı"><div><h2>${u.n}</h2><p class="dim">${flag(u.g+15)}${D.G[u.g]}, ${cls(u).toLocaleLowerCase('tr')}, ${u.a[4]}. seviye</p></div>
+ return `<aside class="tcard" id="tcard"><img class="troop-model" src="${D.TPIC[u.id]}" alt="${esc(u.n)}, örnek donanımı"><div><h2>${u.n}</h2><p class="dim">${flag(u.g+15)}${D.G[u.g]}, ${cls(u).toLocaleLowerCase('tr')}, ${u.a[4]}. seviye</p></div>${brief(u)}
 <p>${LV?n?`Ordunda <b>${n}</b> tane, haftada ${n*wage(u)} dinar.`:`Ordunda yok. Tanesi haftada ${wage(u)} dinar.`:`<label class="fl" style="align-items:center">Ordundaki sayısı <input type="number" id="cnt" min="0" max="999" value="${n}"></label>Tanesi haftada ${wage(u)} dinar.`}${r&&r[3]?` <span class="ok">${r[3]} tanesi şimdi yükselebilir.</span>`:''}</p>
 <div>${bars(u)}</div>${u.up.length?`<div><h3>Yükselince</h3><div style="margin-top:6px">${u.up.map(i=>RI[i]).map(q=>`<button class="next" data-tr="${q.id}"><img src="${D.TPIC[q.id]}" alt=""><span><b>${q.n}</b><small>${cls(q)}, ${q.a[4]}. seviye, ${upcost(u)} dinar</small></span></button>`).join('')}</div></div>`:'<p class="dim">En üst rütbede, daha fazla yükselmez.</p>'}
 <button class="btn" data-more="1" aria-expanded="${!!S.more}">${S.more?'Ayrıntıları kapat':'Ayrıntılar'}</button></aside>`}
@@ -301,7 +309,7 @@ const train2=u=>`<div class="two" style="--m:420px"><div><h3>Talimciler</h3><p>$
    Assumed: hits land head 1, body 2, legs 1; a rider's horse takes half the hits while it lives; accuracy grows with proficiency. Shields, reach and couched lances are left out. */
 const SHOT={'Okçu':8,'Atlı okçu':8,'Arbaletçi':9,'Ciritçi':10},WP={2:0,3:1,4:2,8:3,9:4,10:5},SOAK={k:[.8,1],d:[.65,.5],e:[.5,.75]},RND=[.5,.6125,.725,.8375,.95];
 const soak=(raw,k,arm)=>avg(RND.map(r=>Math.max(0,raw*.95-arm*SOAK[k][0]*r)))*avg(RND.map(r=>Math.exp(-.014*arm*SOAK[k][1]*r)));
-const FIGHT=(()=>{const m=new Map;for(const u of POOL){const t=SHOT[cls(u)],ammo=avg(its(u,t===8?5:t===9?6:0).map(x=>x.th[0])),pick=t?its(u,t):its(u,2,3,4),horse=u.horse?its(u,1):[];
+const FIGHT=(()=>{const m=new Map;for(const u of R){const t=SHOT[cls(u)],ammo=avg(its(u,t===8?5:t===9?6:0).map(x=>x.th[0])),pick=t?its(u,t):its(u,2,3,4),horse=u.horse?its(u,1):[];
  m.set(u,{hp:M.Can(u),arm:[M['Kafa zırhı'](u),M['Gövde zırhı'](u),M['Gövde zırhı'](u),M['Bacak zırhı'](u)],skill:t?u.wp[WP[t]]:0,
   horse:horse.length?{hp:avg(horse.map(x=>x.hp||100)),arm:avg(horse.map(x=>x.body))}:null,
   hits:pick.map(x=>{const wp=.85+.0015*u.wp[WP[x.t]],bonus=x.t===8?1+.14*Math.min(sk(u,'Güçlü Germe'),x.diff+4):x.t===9?1:x.t===10?1+.1*sk(u,'Güçlü Fırlatma'):1+.08*sk(u,'Güçlü Darbe'),ride=u.horse&&(x.t===8||x.t===10)?.8+.019*sk(u,'Atlı Okçuluk'):1,rate=x.sp/100*(t?u.wp[WP[t]]/100:1);
@@ -309,26 +317,27 @@ const FIGHT=(()=>{const m=new Map;for(const u of POOL){const t=SHOT[cls(u)],ammo
  return m})();
 const dealt=(a,arm)=>avg(a.hits.map(l=>Math.max(...l.map(h=>soak(h.raw,h.k,arm)*h.rate)))),onto=(a,b)=>avg(b.arm.map(x=>dealt(a,x)));
 const lasts=(b,a)=>{const own=b.hp/Math.max(.1,onto(a,b));return own+(b.horse?Math.min(own,b.horse.hp/Math.max(.1,dealt(a,b.horse.arm))):0)};
-const TOPS=(()=>{const all=[...FIGHT.values()].filter(f=>f.hits.length),r=new Map(POOL.map(u=>{const f=FIGHT.get(u);if(!f.hits.length)return [u,[-99,0,0]];const o=Math.exp(avg(all.map(e=>-Math.log(lasts(e,f))))),d=Math.exp(avg(all.map(e=>Math.log(lasts(f,e)))));return [u,[Math.log(o*d),o,d]]}));
+const TOPS=(()=>{const all=POOL.map(u=>FIGHT.get(u)).filter(f=>f.hits.length),r=new Map(POOL.map(u=>{const f=FIGHT.get(u);if(!f.hits.length)return [u,[-99,0,0]];const o=Math.exp(avg(all.map(e=>-Math.log(lasts(e,f))))),d=Math.exp(avg(all.map(e=>Math.log(lasts(f,e)))));return [u,[Math.log(o*d),o,d]]}));
  return [['Piyade',['Piyade']],['Süvari',['Süvari']],['Atıcı',['Okçu','Arbaletçi','Ciritçi']],['Atlı okçu',['Atlı okçu']]].map(([c,k])=>{const l=POOL.filter(u=>k.includes(cls(u))).sort((a,b)=>r.get(b)[0]-r.get(a)[0]),top=l.slice(0,3),mx=f=>Math.max(...l.map(f));
   // one short reason: what it leads the class in, else its strongest side next to the other two
   const why=[[u=>r.get(u)[1],'en sert vuran','sert vurur'],[u=>r.get(u)[2],'en dayanıklı','dayanıklı'],...(SHOT[k[0]]?[[u=>FIGHT.get(u).skill,'en isabetli','isabetli']]:[[u=>avg(FIGHT.get(u).arm),'en zırhlı','zırhlı']])],
   text=u=>{const lead=why.filter(([f])=>f(u)>=mx(f)&&l.filter(q=>f(q)>=mx(f)).length===1).slice(0,2).map(w=>w[1]);if(lead.length)return lead.join(', ');return why.map(([f,,w])=>[f(u)/avg(top.map(f)),w]).sort((a,b)=>b[0]-a[0])[0][1]};
   return [c,top.map(u=>[u,text(u),r.get(u)])]})})();
-const tops=()=>`<p class="dim">En iyisi solda.</p>${TOPS.map(([c,l])=>`<h3>${c}</h3><div class="strip">${l.map(([u,w])=>tnode(u,1,`<span class="why">${w[0].toLocaleUpperCase('tr')+w.slice(1)}</span>`)).join('')}</div>`).join('')}`;
+if(S.tr==null)S.tr=TOPS[0][1][0][0].id;
+const tops=()=>`<p class="dim">En iyisi solda.</p><div class="tops">${TOPS.map(([c,l])=>`<section><h3>${c}</h3><div class="strip">${l.map(([u,w])=>tnode(u,1,`<span class="why">${w[0].toLocaleUpperCase('tr')+w.slice(1)}</span>`)).join('')}</div></section>`).join('')}</div>`;
 function tsheet(){const u=RI[S.tr],best=S.tsort&&S.tsort!=='class'&&POOL.filter(q=>M[S.tsort](q)>0).sort((a,b)=>M[S.tsort](b)-M[S.tsort](a)).slice(0,20);
- return `<div class="troops"><div><div id="army">${army()}</div><div class="best"><h3>Bütün askerler</h3>${S.tsort?`<select id="tsortsel" aria-label="Neye göre sıralansın"><option value="class">Sınıfa göre</option><optgroup label="Tek özelliğe göre">${Object.keys(M).filter(k=>!LOW.includes(k)).map(n=>`<option ${S.tsort===n?'selected':''}>${n}</option>`).join('')}</optgroup></select>`:''}</div>
+ return `<div class="troops"><div><div id="army">${LV||G.men?army():''}</div><div class="best"><h3>Bütün askerler</h3>${S.tsort?`<select id="tsortsel" aria-label="Neye göre sıralansın"><option value="class">Sınıfa göre</option><optgroup label="Tek özelliğe göre">${Object.keys(M).filter(k=>!LOW.includes(k)).map(n=>`<option ${S.tsort===n?'selected':''}>${n}</option>`).join('')}</optgroup></select>`:''}</div>
 ${seg('tabs','grp',[[-1,'En iyiler'],...D.G.map((n,g)=>[g,n])],S.tsort?-1:S.grp)}${S.tsort==='class'?tops():best?`<div class="strip">${best.map(q=>tnode(q,1,S.tsort+': '+M[S.tsort](q))).join('')}</div>`:`<p class="dim">${NOTE[S.grp]}</p>${tree()}`}</div>${tcard(u)}</div>
 ${S.more?`<section class="more d" id="more"><h2>${u.n}</h2>${seg('tabs','ttab',[['info','Bilgi'],['train','Eğitim'],['gear','Ekipman'],['cmp','Karşılaştır']],S.ttab)}${TT[S.ttab](u)}</section>`:''}`}
 /* frame */
-const NAV=[['now','Şimdi'],['comp','Yoldaşlar'],['troop','Askerler'],['map','Harita']];let open=false,last='';
+const NAV=[['now','Şimdi'],['comp','Yoldaşlar'],['troop','Askerler'],['army','Ordum'],['map','Harita']];let open=false,last='';
 function when(t){const d=new Date(t),day=d.toDateString()===new Date().toDateString();return d.toLocaleString('tr',{...(day?{}:{day:'numeric',month:'short'}),hour:'2-digit',minute:'2-digit'})}
 function frame(){document.body.dataset.v=S.v;document.body.classList.toggle('open',open);$('#nav').innerHTML=NAV.map(([k,n])=>`<button data-v="${k}" ${S.v===k?'aria-current="page"':''}>${n}</button>`).join('');
  $('#wiki-link').setAttribute('aria-pressed',String(S.v==='wiki'));
  $('#sav').innerHTML=LV?`<label class="sw"><input type="checkbox" id="meta" ${S.meta?'checked':''}>Gizli bilgiler</label><span class="tm">Kayıt ${when(LV.time)}</span><button data-connect="1" title="Son kaydı okur ve yenilerini izler">Yenile</button>`:'<button class="go" data-connect="1">Kaydımı bağla</button>';
  $('#me').innerHTML=(gmsg?`<span class="bad">${esc(gmsg)}</span>`:'')+(LV?`<b>${esc(LV.me.n)}, ${G.lv}. seviye</b><span><b>${G.gold}</b> dinar</span><span class="${G.room<0?'bad':''}"><b>${G.men+G.hired.length}/${G.lim}</b> kişi</span><span>Haftada <b>${G.pay}</b> dinar maaş</span>${G.pay?`<span class="${G.gold<G.pay*2?'bad':''}">Paran <b>${Math.floor(G.gold/G.pay)}</b> hafta yeter</span>`:''}${dir||one?'':'<span class="bad">Kayıt izlenmiyor.</span>'}<button class="lnk" data-pick="1">Başka kayıt seç</button>`:'')}
-function draw(){calc();if(S.cur<0&&!LV)S.cur=13;const key=[S.v,S.cur,S.v==='troop'||S.tr,S.tab,S.ttab,S.pl].join(),was=key===last?[...$('#body').querySelectorAll('details')].map(d=>d.open):[];frame();if(S.v==='comp')$('#side').innerHTML=clist();
- $('#body').innerHTML=(S.v==='comp'?'<button class="lnk" id="back" data-back="1">Listeye dön</button>':'')+`<div class="d">${{now:nowpage,comp:csheet,troop:tsheet,map:mappage,wiki:wikipage}[S.v]()}</div>`;$('#body').querySelectorAll('details').forEach((d,i)=>d.open=!!was[i]);if(key!==last)$('#body').scrollTop=0;last=key;gpins();full?fit():view();borders();save()}
+function draw(){calc();if(S.cur<0&&!LV)S.cur=13;const key=[S.v,S.cur,S.v==='troop'||S.tr,S.tab,S.ttab,S.pl,S.job].join(),was=key===last?[...$('#body').querySelectorAll('details')].map(d=>d.open):[];frame();if(S.v==='comp')$('#side').innerHTML=clist();
+ $('#body').innerHTML=(S.v==='comp'?'<button class="lnk" id="back" data-back="1">Listeye dön</button>':'')+`<div class="d">${{now:nowpage,comp:csheet,troop:tsheet,army:armypage,map:mappage,wiki:wikipage}[S.v]()}</div>`;$('#body').querySelectorAll('details').forEach((d,i)=>d.open=!!was[i]);if(key!==last)$('#body').scrollTop=0;last=key;gpins();full?fit():view();borders();save()}
 const setPlan=f=>{const p=structuredClone(plan(S.cur));f(p);S.plan[S.cur]=p};
 let moved=false;
 const search=()=>{const q=$('#q').value.trim().toLocaleLowerCase('tr'),h=n=>n.toLocaleLowerCase('tr').includes(q);$('#res').innerHTML=q?[...C.flatMap((c,i)=>h(c.n)||h(GUIDE[i][0])?[[`cur="${i}"`,c.n,GUIDE[i][0]]]:[]),...R.flatMap(u=>h(u.n)?[[`tr="${u.id}"`,u.n,'Asker']]:[]),...D.P.flatMap((p,j)=>h(p.n)?[[`pl="${j}"`,p.n,['Şehir','Kale','Köy'][p.t]]]:[])].slice(0,8).map(([a,n,k])=>`<button data-${a}><span>${n}</span><span class="dim">${k}</span></button>`).join('')||'<p style="padding:8px 10px">Sonuç yok.</p>':''};
@@ -338,7 +347,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('#find'))$('#res').in
  let go=null;if(d.v){S.v=d.v;open=false;full=true}if(d.back)open=false;
  if(d.pt!=null){GP=go=GL[+d.pt];if(go.pl!=null)S.pl=go.pl;S.v='map'}if(d.pl!=null){S.pl=+d.pl;GP=go=D.P[S.pl];S.v='map'}
  if(d.cur!=null){S.cur=+d.cur;S.v='comp';open=true;if(d.t)S.tab=d.t}if(d.tr!=null){if(!b.closest('.strip,#tcard,#more'))S.tsort='';S.tr=+d.tr;S.grp=RI[S.tr].g;S.v='troop';open=true}if(d.grp==='-1'){S.tsort='class';S.tr=TOPS[0][1][0][0].id;S.grp=RI[S.tr].g}else if(d.grp!=null){S.grp=+d.grp;S.tsort='';S.tr=sorted(S.grp).at(-1).id;open=true}
- if(d.list){S.gl=d.list;S.v='map'}if(d.tab)S.tab=d.tab;if(d.ttab)S.ttab=d.ttab;if(d.more)S.more=!S.more;if(d.disband)S.army={};
+ if(d.list){S.gl=d.list;S.v='map'}if(d.tab)S.tab=d.tab;if(d.ttab)S.ttab=d.ttab;if(d.more)S.more=!S.more;if(d.job){S.job=d.job;S.model=0}if(d.model)S.model=+d.model;if(d.size)S.size=+d.size;if(d.disband)S.army={};
  if(d.toggle!=null){const i=+d.toggle;S.sel=inn(i)?S.sel.filter(j=>j!==i):[...S.sel,i]}
  if(d.preset)S.sel=mix(PRESET[d.preset]);if(d.clear)S.sel=[...G.hired];
  if(d.auto)S.plan[S.cur]=suggest(S.cur,plan(S.cur).lv);if(d.reset){delete S.plan[S.cur];if(LV)applySave()}
@@ -477,8 +486,8 @@ function todo() {
   // a planned trainer wins over an unplanned one, so advice never contradicts the plan
   const pick = tr.find(inn) ?? tr.find(i => !clash(i).length); if (pick != null && troops.some(([t]) => RI[t].up.length && RI[t].a[4] < C[pick].a[4] && !xpday(RI[t], G.now))) { const x = XP[C[pick].s.Talimci], low = troops.filter(([t]) => RI[t].a[4] < C[pick].a[4] && RI[t].up.length); a.push([ACC[pick] + ' al', `${gain(pick)} askerin ${C[pick].a[4]}. seviyenin altında ve şu an eğitilmiyor. ${C[pick].n} her birine günde ${x} XP verir, yaklaşık ${Math.ceil(needxp(RI[low[0][0]]) / x)} günde yükselirler.${price(pick)}${where(pick)}`, C[pick].n + ' bilgisi', `cur="${pick}"`]) }
   if (!G.hired.some(i => (LV.comp[i].s.Cerrahlık || 0) > 1) && (LV.me.s.Cerrahlık || 0) < 2 && ok(11)) a.push([ACC[11] + ' al', `Cerrahlık 4 ile gelir, askerlerin daha az ölür.${price(11)}${where(11)}`, 'Jeremus bilgisi', 'cur="11"']);
-  const w = G.want.length; if (G.room <= 0) a.push(['Orduda yer aç', `Sınırın ${G.lim}, sende ${G.men + G.hired.length} kişi var. Liderlik, Karizma ve şöhret sınırı artırır.`, 'Orduna bak', 'v="troop"']); else if (w && G.room <= w) a.push([`Boş ${G.room} yeri yoldaşlara ayır`, `Sınırın ${G.lim}, sende ${G.men + G.hired.length} kişi var. Planında alınacak ${w} yoldaş duruyor, köyden asker doldurursan yer kalmaz.`, 'Kadro planını gör', 'v="comp"']);
-  else { const v = S.meta && LISTS.vol[1]()[0]; a.push([`${G.room - w} asker daha topla`, `Sınırın ${G.lim}.${w ? ` Planındaki ${w} yoldaşa yer ayırdım.` : ''}${v ? ` En yakın gönüllüler ${v.n} köyünde: ${v.r}.` : ' Köylerden gönüllü alabilirsin.'}`, ...(v ? ['Haritada gör', `pl="${v.pl}"`] : ['Orduna bak', 'v="troop"'])]) }
+  const w = G.want.length; if (G.room <= 0) a.push(['Orduda yer aç', `Sınırın ${G.lim}, sende ${G.men + G.hired.length} kişi var. Liderlik, Karizma ve şöhret sınırı artırır.`, 'Orduna bak', 'v="army"']); else if (w && G.room <= w) a.push([`Boş ${G.room} yeri yoldaşlara ayır`, `Sınırın ${G.lim}, sende ${G.men + G.hired.length} kişi var. Planında alınacak ${w} yoldaş duruyor, köyden asker doldurursan yer kalmaz.`, 'Kadro planını gör', 'v="comp"']);
+  else { const v = S.meta && LISTS.vol[1]()[0]; a.push([`${G.room - w} asker daha topla`, `Sınırın ${G.lim}.${w ? ` Planındaki ${w} yoldaşa yer ayırdım.` : ''}${v ? ` En yakın gönüllüler ${v.n} köyünde: ${v.r}.` : ' Köylerden gönüllü alabilirsin.'}`, ...(v ? ['Haritada gör', `pl="${v.pl}"`] : ['Orduna bak', 'v="army"'])]) }
   const b = S.meta && near(LV.band.filter(x => !x.lair && x.c >= 4 && x.c <= G.men * .7))[0]; if (b) { a.push(['Kolay bir savaşla asker eğit', `En yakın kolay hedef: ${b.n}, ${b.c} kişi.`, 'Haydutları göster', 'list="band"']) }
   const ends = t => { const u = RI[t]; return u.up.length ? [...new Set(u.up.flatMap(ends))] : [cls(u).toLocaleLowerCase('tr')] }, fork = troops.filter(([t]) => RI[t].up.length > 1).sort((p, q) => q[1] - p[1])[0];
   if (fork) a.push([`${fork[1]} ${RI[fork[0]].n} için yol seç`, RI[fork[0]].up.map(t => `${short(RI[t])} seçersen sonu ${ends(t).join(' ya da ')} olur`).join('. ') + '.', 'Ağaca bak', `tr="${fork[0]}"`]);
@@ -507,6 +516,111 @@ document.addEventListener('dragover', e => e.preventDefault());
 document.addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer.files[0], h = e.dataTransfer.items[0]?.getAsFileSystemHandle?.(); (h || Promise.resolve()).then(async h => { if (!h) throw 0; hold(h); await poll(true); watch() }).catch(() => f && loadSave(f)) });
 $('#savefile').addEventListener('change', e => { const f = e.target.files[0]; if (f) loadSave(f); e.target.value = '' });
 idb(s => s.get('dir')).then(async h => { if (h && await h.queryPermission({ mode: 'read' }) === 'granted') { hold(h); await poll(); watch(); draw() } }).catch(() => {});
+
+/* Ordum: the player's army against a chosen job, a model army beside it, and tactics.
+   Strength comes from the fights in FIGHT. The needed shares and the verdict limits are judgement. */
+const ROLE = { p: 'piyade', a: 'atıcı', s: 'süvari' };
+const role = u => ({ Piyade: 'p', Süvari: 's', 'Atlı okçu': 's' })[cls(u)] || 'a';
+const FROM = { p: 'Nord ve Rodok', a: 'Rodok ve Vaegir', s: 'Svadya ve Kergit' };
+/* average log advantage over every troop of the pool, 0 = an average troop; on walls riders fight on foot */
+const power = (() => {
+  const seen = new Map;
+  return (u, foot) => {
+    const key = u.id + (foot ? 'f' : ''); if (seen.has(key)) return seen.get(key);
+    const f = { ...FIGHT.get(u), ...(foot ? { horse: null } : {}) };
+    const v = f.hits.length ? avg(POOL.map(q => { const e = { ...FIGHT.get(q), ...(foot ? { horse: null } : {}) }; return e.hits.length ? Math.log(lasts(f, e) / lasts(e, f)) : 0 })) : -3;
+    seen.set(key, v); return v;
+  };
+})();
+const JOBS = {
+  open: { n: 'Açık arazi', min: 25, size: ['Kendinden kalabalık orduya girme, küçük birlikleri seç.', 'Herkes sahaya aynı anda çıkmayabilir. En iyi askerlerini birlik listesinin üstüne koy, önce onlar girer.'], need: { s: .2, a: .15, p: .25 }, good: .3, weak: -1,
+    plus: { p: 'hattı tutar', a: 'yaklaşanı eritir', s: 'düşmanı yandan vurur' },
+    minus: { p: 'Önde duracak piyaden az, atıcıların korumasız kalır.', a: 'Atıcın az, düşman rahat yaklaşır.', s: 'Süvarin az, düşmanın atlısına yetişemezsin.' },
+    models: [
+      { n: 'Dengeli', mix: { p: 50, a: 30, s: 20 }, t: ['Svadyalı Çavuş', 'Svadyalı Keskin Nişancı', 'Svadyalı Şövalye'], why: 'Piyade tutar, atıcı eritir, süvari yandan bitirir.', plus: 'Her savaşta iş görür.', minus: 'Hiçbir işte en iyisi değil.' },
+      { n: 'Ağır süvari', mix: { p: 0, a: 0, s: 100 }, t: ['Svadyalı Şövalye', 'Sarranid Memlük'], why: 'Zırhlı atlılar hep birlikte hücum eder.', plus: 'Açık arazide ezer, haritada hızlı gider.', minus: 'Pahalı. Mızraklı piyadeye ve kale duvarına karşı zorlanır.' },
+      { n: 'Atlı okçu', mix: { p: 0, a: 0, s: 100 }, t: ['Kıdemli Kergit Atlı Okçusu', 'Kergit Kargıcısı'], why: 'Okçular uzaktan yıpratır, kargıcılar kalanı bitirir.', plus: 'Yavaş düşmana karşı az kayıp verir.', minus: 'Kuşatmada zayıf. Çok atıcısı olan düşman atları vurur.' }] },
+  siege: { n: 'Kale almak', min: 60, size: ['Kale için az. Önce sayını artır ya da bir lordun kuşatmasına katıl.', 'Merdivene aynı anda birkaç kişi sığar, zırhlıları öne ver.'], foot: true, need: { p: .4, a: .2 }, good: .4, weak: -.8,
+    plus: { p: 'merdivenden çıkar', a: 'duvardakileri vurur' },
+    minus: { p: 'Piyaden az, merdivenden çıkacak kimse kalmaz.', a: 'Atıcın az, duvardaki okçular rahat atış yapar.' },
+    models: [{ n: 'Kuşatmacı', mix: { p: 75, a: 25, s: 0 }, t: ['Nord Kahramanı', 'Rodok Çavuşu', 'Rodok Keskin Nişancısı'], why: 'Atıcılar duvarı seyreltir, zırhlı piyade merdivenden çıkar.', plus: 'Dar merdivende her askeri güçlü.', minus: 'Açık arazide atlı düşmana yakalanır.' }] },
+  defend: { n: 'Kale savunmak', min: 25, size: ['Duvara yayılma, herkesi merdiven başında topla.', 'Piyadenin bir kısmını duvarın arkasında yedek beklet.'], foot: true, need: { a: .35, p: .25 }, good: .3, weak: -1.3,
+    plus: { p: 'merdiven başını tutar', a: 'yaklaşanı duvardan vurur' },
+    minus: { p: 'Piyaden az, merdiven başı düşerse atıcıların dayanamaz.', a: 'Atıcın az, duvarın avantajını kullanamazsın.' },
+    models: [{ n: 'Rodok duvarı', mix: { p: 45, a: 55, s: 0 }, t: ['Rodok Keskin Nişancısı', 'Rodok Çavuşu'], why: 'Arbaletçi duvardan vurur, Çavuş merdiven başını kapatır.', plus: 'Kalabalık düşmanı bile az kişiyle durdurur.', minus: 'Yavaştır, açık arazide kaçanı yakalayamaz.' }] },
+  bandit: { n: 'Haydut avı', min: 12, size: ['Sayın bu iş için uygun, küçük ordu haritada hızlıdır.', 'Kalabalık ordu yavaştır, haydutlar kaçar. Bir kısmını garnizona bırak.'], need: { s: .2, a: .15 }, good: -.8, weak: -2.2,
+    plus: { p: 'hattı tutar', a: 'yaklaşanı eritir', s: 'kaçanı yakalar' },
+    minus: { a: 'Atıcın az, haydutlar kayıpsız yaklaşır.', s: 'Süvarin az, savaşta kaçanı yakalayamazsın.' },
+    models: [{ n: 'Hafif ve hızlı', mix: { p: 25, a: 25, s: 50 }, t: ['Svadyalı Zırhlı Süvari', 'Svadyalı Arbaletçi', 'Svadyalı Piyade'], why: 'Süvari kovalar, kalanlar üstüne geleni karşılar.', plus: 'Kaçanı yakalar, maaşı ağır süvariden az.', minus: 'Büyük lord ordusuna karşı ince kalır.' }] },
+};
+/* Order names are the game's own Turkish. min = soldiers needed per role; heavy = foot soldiers of level 19 or more */
+const TACTICS = {
+  open: [
+    { n: 'Piyade tutsun, süvari yandan vursun', min: { p: 15, a: 8, s: 8 }, group: 'Piyade 1, okçu ve arbaletçi 2, süvari 3. grupta.',
+      steps: [['Hepsi', 'Bu konumda kal', 'F1 F1', 'Bir tepenin üstünde dur.'], ['Piyade', 'On adım öne çık', 'F2 F1', 'Atıcıların önüne geçsinler.'], ['Piyade', 'Yakın dur', 'F2 F4', 'Atlılar aradan geçemesin.'], ['Süvari', 'Beni izle', 'F1 F2', 'Yana doğru aç, düşmandan uzak dur.'], ['Süvari', 'Hücum', 'F1 F3', 'Düşman piyadene çarpınca yandan gir.']],
+      yes: 'Düşman üstüne geliyorsa.', no: 'Düşman atlı okçuysa. Süvarin peşlerinden dağılır.', size: ['Süvarini uzağa yollama, birkaç atlı tek başına erir.', 'Süvariyi 3 ve 4. gruba böl, iki yandan birden gir.'] },
+    { n: 'Tepede bekle', min: { p: 15, a: 10 }, group: 'Piyade 1, atıcılar 2. grupta. Süvarin varsa 3. grupta arkada beklesin.',
+      steps: [['Hepsi', 'Bu konumda kal', 'F1 F1', 'Yamacı seç, arkan tepeye gelsin.'], ['Piyade', 'On adım öne çık', 'F2 F1', 'Atıcıların önünde dursunlar.'], ['Piyade', 'Yakın dur', 'F2 F4', 'Sık duran hattı atlı zor yarar.'], ['Hepsi', 'Hücum', 'F1 F3', 'Atlılarının çoğu düşünce saldır.']],
+      yes: 'Kergit ve Svadya gibi atlısı bol düşmana karşı.', no: 'Düşmanın atıcısı seninkinden çoksa. Bekledikçe erirsin.', size: ['Hattı kısa tut, sen de atıcıların yanında kal.', 'Atıcıları ikiye böl, piyadenin iki yanına koy.'] }],
+  siege: [
+    { n: 'Önce duvarı temizle', min: { p: 20, a: 15 }, group: 'Piyade 1, atıcılar 2. grupta.',
+      steps: [['Piyade', 'Bu konumda kal', 'F1 F1', 'Ok menzilinin dışında beklesinler.'], ['Atıcılar', 'Bu konumda kal', 'F1 F1', 'Duvarı görecek kadar yaklaşsınlar.'], ['Atıcılar', 'Atış serbest', 'F3 F2', 'Duvardaki okçular azalana kadar bekle.'], ['Hepsi', 'Hücum', 'F1 F3', 'Okun bitmeye yakın hep birlikte çık.']],
+      yes: 'Atıcın bolsa ve duvarda az okçu varsa.', no: 'Rodok kalelerinde. Duvarda çok arbaletçi olur, atışmayı kaybedersin.', size: ['Atıcını harcama, okun bitince geri çekil.', 'Atıcıları geniş diz, duvarın her yerine ok gitsin.'] },
+    { n: 'Zırhlı piyadeyle yüklen', min: { p: 25 }, heavy: 20, group: 'Zırhlı piyade 1. grupta. Zayıf askerleri 4. gruba al, arkadan gelsinler.',
+      steps: [['4. grup', 'Bu konumda kal', 'F1 F1', 'Merdiveni tıkamasınlar.'], ['Piyade', 'Hücum', 'F1 F3', 'Hemen merdivene koşsunlar.'], ['4. grup', 'Hücum', 'F1 F3', 'Piyade duvara tutununca gönder.']],
+      yes: 'Merdivenli kalelerde, ordunun çoğu ağır piyadeyse.', no: 'Kuşatma kulesi varsa. Kule yavaş gider, yolda ok yersin.', size: ['Az kişiyle deneme, merdivende tükenirler.', 'Piyadeyi iki dalgaya böl, ikincisi ilkinin yerini alsın.'] }],
+  defend: [
+    { n: 'Merdiven başını tut', min: { p: 10, a: 10 }, group: 'Piyade 1, atıcılar 2. grupta. Süvari de piyadeyle dursun.',
+      steps: [['Piyade', 'Bu konumda kal', 'F1 F1', 'Merdivenin duvara değdiği yerde.'], ['Piyade', 'Yakın dur', 'F2 F4', 'Çıkan tek tek karşılansın.'], ['Atıcılar', 'Bu konumda kal', 'F1 F1', 'Merdiveni yandan gören duvara koy.'], ['Atıcılar', 'Atış serbest', 'F3 F2', 'Savaş bitene kadar böyle kalsın.']],
+      yes: 'Düşman senden kalabalıksa.', no: 'Hücum emri verirsen. Herkes yerini bırakır, duvar boşalır.', size: ['Tek noktayı tut, atıcıların da merdivene yakın dursun.', 'Piyadenin yarısını 4. grupta geride tut, hat incelince yolla.'] }],
+  bandit: [
+    { n: 'Süvariyle kovala', min: { s: 6 }, group: 'Süvari 3. grupta, kalanlar 1 ve 2’de.',
+      steps: [['Piyade ve atıcılar', 'Bu konumda kal', 'F1 F1', 'Düşman onlara doğru gelsin.'], ['Süvari', 'Beni izle', 'F1 F2', 'Yandan dolaş.'], ['Süvari', 'Hücum', 'F1 F3', 'Haydutlar piyadeye yaklaşınca gir.'], ['Hepsi', 'Sadece ezici silahlar kullan', 'F3 F3', 'Esir almak istiyorsan, ezici silahın varsa.']],
+      yes: 'Yaya haydutlara karşı.', no: 'Bozkır haydutları atlı okçudur, kovalarken dağılırsın.', size: ['Süvarinin başında sen git, yalnız yollama.', 'Hepsini sürme, süvari tek başına yeter.'] },
+    { n: 'Bekle, ok yağdır', min: { a: 8 }, group: 'Piyade 1, atıcılar 2. grupta.',
+      steps: [['Hepsi', 'Bu konumda kal', 'F1 F1', 'Yüksek bir yerde dur.'], ['Piyade', 'On adım öne çık', 'F2 F1', 'Atıcıları korusunlar.'], ['Hepsi', 'Hücum', 'F1 F3', 'Haydutlar azalınca bitir.']],
+      yes: 'Süvarin yoksa ya da askerin acemiyse.', no: 'Haydutlar üstüne gelmiyorsa.', size: ['Piyade atıcıya yakın dursun, aradan sızan olmasın.', 'Bekleme, sayın yeter. Doğrudan hücum et.'] }],
+};
+const TSRC = [['Emir tuşları ve diziliş', '48700/discussions/0/616198623979362387/'], ['Atlıya karşı savaş', '48700/discussions/0/1333474229084525256/'], ['Kuşatma', '48700/discussions/0/540733524387519061']];
+
+function judge(job) {
+  const J = JOBS[job], rows = G.army.filter(r => RI[r[0]]), n = rows.reduce((x, r) => x + r[1], 0); if (!n) return null;
+  const has = { p: 0, a: 0, s: 0 }; rows.forEach(([t, q]) => has[role(RI[t])] += q);
+  const use = J.foot ? { p: has.p + has.s, a: has.a, s: 0 } : has;             // riders climb ladders like everyone else
+  const q = rows.reduce((x, [t, c]) => x + power(RI[t], J.foot) * c, 0) / n, gaps = Object.keys(J.need).filter(k => use[k] / n < J.need[k]).sort((x, y) => use[x] / n / J.need[x] - use[y] / n / J.need[y]);
+  const pts = (q > J.good ? 2 : q > J.weak ? 1 : 0) - (gaps.length > 1 ? 1 : 0), mark = n < J.min / 2 || pts <= 0 ? 0 : pts === 2 && !gaps.length && n >= J.min ? 2 : 1;
+  const best = Object.keys(J.plus).filter(k => use[k] && !gaps.includes(k)).sort((x, y) => use[y] / (J.need[y] || .3) - use[x] / (J.need[x] || .3))[0];
+  const bad = [n < J.min && `${n} askerin bu iş için az, en az ${J.min} olsun.`, ...gaps.map(k => J.minus[k]), q <= J.good && (q > J.weak ? 'Askerlerin orta seviyede, en üst rütbelere karşı zorlanırlar.' : 'Askerlerin acemi, güçlü düşmana karşı çok kayıp verirsin.')].filter(Boolean);
+  // what to do: the upgrade that fills the gap or ends strongest, then recruits
+  const ends = u => u.up.length ? u.up.flatMap(i => RI[i] ? ends(RI[i]) : []) : [u], worth = u => Math.max(...ends(u).map(e => power(e, J.foot) - (J.foot && role(e) === 's' ? 3 : 0) + (gaps[0] && (J.foot && role(e) === 's' ? 'p' : role(e)) === gaps[0] ? 9 : 0)));
+  const ups = rows.filter(([t]) => RI[t].up.some(i => RI[i])).map(r => { const to = RI[r[0]].up.map(i => RI[i]).filter(Boolean).sort((x, y) => worth(y) - worth(x))[0]; return { r, u: RI[r[0]], to, w: worth(to) } }).sort((x, y) => !!y.r[3] - !!x.r[3] || (y.w > 5) - (x.w > 5) || y.r[1] - x.r[1]), more = gaps[0] && Math.ceil((J.need[gaps[0]] * n - use[gaps[0]]) / (1 - J.need[gaps[0]]));
+  return { n, has, q, gaps, mark, best: best && `${use[best]} ${J.foot && best === 'p' && has.s ? 'yakın dövüşçün' : { p: 'piyaden', a: 'atıcın', s: 'süvarin' }[best]} ${J.plus[best]}.`, bad: bad.slice(0, 2), up: ups[0], more };
+}
+const mixbar = m => { const l = Object.keys(ROLE).filter(k => m[k]); return `<div class="mix" aria-hidden="true">${l.map(k => `<span class="m${k}" style="flex:${m[k]}"></span>`).join('')}</div><p class="mixkey">${l.map(k => `<span><i class="m${k}"></i>${m[k]} ${ROLE[k]}</span>`).join('')}</p>` };
+/* 0 few, 1 middle, 2 many */
+const band = n => n < 45 ? 0 : n < 90 ? 1 : 2, sizeNote = (o, n) => band(n) === 1 ? '' : `<p><b>${n} kişiyle:</b> ${o.size[band(n) / 2]}</p>`;
+const split = (mix, n) => { const o = {}, l = Object.keys(ROLE).filter(k => mix[k]); let left = n; l.forEach((k, i) => { o[k] = i === l.length - 1 ? left : Math.round(mix[k] * n / 100); left -= o[k] }); return o };
+function tactic(t, n, groups) {
+  const f = Math.min(2, Math.max(.4, n / 60)), min = k => Math.ceil(t.min[k] * f);
+  const has = { p: 0, a: 0, s: 0 }; let heavy = 0; G.army.forEach(([id, n]) => { const u = RI[id]; if (!u) return; has[role(u)] += n; if (role(u) === 'p' && u.a[4] >= 19) heavy += n });
+  const miss = Object.keys(t.min).filter(k => has[k] < min(k)).map(k => `${min(k) - has[k]} ${ROLE[k]}`); if (t.heavy * f > heavy) miss.push(`${Math.ceil(t.heavy * f) - heavy} zırhlı piyade`);
+  return `<details class="tac"><summary>${t.n}${G.men ? miss.length ? `<small class="dim">Önce ${miss.join(', ')} daha lazım</small>` : '<small class="ok">Ordunla olur</small>' : ''}</summary>
+<p><b>Gruplar:</b> ${t.group} <span class="dim">(${Object.keys(ROLE).filter(k => groups[k]).map(k => groups[k] + ' ' + ROLE[k]).join(', ')})</span></p>${sizeNote(t, n)}<ol class="steps">${t.steps.map(([who, o, k, why]) => `<li><b>${who}: ${o}</b> <kbd>${k}</kbd><br><span class="dim">${why}</span></li>`).join('')}</ol>
+<p><b class="ok">İşe yarar:</b> ${t.yes}</p><p><b class="bad">Yaramaz:</b> ${t.no}</p></details>`;
+}
+function armypage() {
+  if (!JOBS[S.job]) S.job = 'open';
+  const J = JOBS[S.job], v = judge(S.job), m = J.models[S.model] || J.models[0], list = m.t.map(n => R.find(u => u.n === n)), own = G.army.reduce((x, r) => x + (RI[r[0]] ? r[1] : 0), 0), pick = +S.size || (own ? 0 : 60), n = pick || own, parts = split(m.mix, n), by = k => list.filter(u => role(u) === k);
+  const pay = Math.round(Object.keys(ROLE).reduce((x, k) => x + (m.mix[k] ? avg(by(k).map(u => wage(u))) * m.mix[k] / 100 * n : 0), 0) / 10) * 10;
+  const mine = v ? `<p class="mark ${['bad', 'mid', 'ok'][v.mark]}">${['Zayıf', 'Orta', 'İyi'][v.mark]}</p>${mixbar(v.has)}${v.best ? `<p><b class="ok">Artısı:</b> ${v.best}</p>` : ''}${v.bad.length ? `<p><b class="bad">Eksisi:</b> ${v.bad.join(' ')}</p>` : ''}
+${v.up || v.more ? `<div class="todo2"><h3>Şimdi ne yap?</h3><ul>${v.more ? `<li>${v.more} ${ROLE[v.gaps[0]]} daha edin. En iyileri ${FROM[v.gaps[0]]} ordusunda.${LV && G.room < v.more ? ` Şu an ${Math.max(0, G.room)} kişilik yerin var, kalanı için zayıf askerleri bırak.` : ''}</li>` : ''}${v.up ? `<li>${troop(v.up.u.id)} askerlerini ${troop(v.up.to.id)} yap.${v.up.r[3] ? ` <span class="ok">${v.up.r[3]} tanesi hazır</span>, tanesi ${upcost(v.up.u)} dinar.` : ' Henüz hazır olan yok.'}</li>` : ''}</ul></div>` : ''}`
+    : `<p>${LV ? 'Ordunda asker yok.' : 'Kaydını bağla, ordunu bu iş için değerlendireyim.'}</p>${LV ? '' : '<button class="btn" data-connect="1">Kaydımı bağla</button> <button class="lnk" data-v="troop">ya da askerlerini elle gir</button>'}`;
+  return `<h2>Ne yapacaksın?</h2>${seg('tabs', 'job', Object.entries(JOBS).map(([k, j]) => [k, j.n]), S.job)}
+<div class="size"><b>Kaç kişiyle?</b>${seg('nat', 'size', [...(own ? [[0, `Benim ordum, ${own}`]] : []), [30, '30'], [60, '60'], [120, '120']], pick)}</div>
+<div class="armies"><section class="you" id="mine"><h3>Senin ordun</h3>${mine}</section><section id="model"><h3>Bu iş için iyi bir ordu</h3>${J.models.length > 1 ? seg('nat', 'model', J.models.map((x, i) => [i, x.n]), J.models.indexOf(m)) : ''}<p>${m.why}</p>${mixbar(parts)}
+<div class="strip">${list.map(u => tnode(u, 1)).join('')}</div><p><b class="ok">Artısı:</b> ${m.plus}</p><p><b class="bad">Eksisi:</b> ${m.minus}</p><p class="dim">${n} kişisi haftada yaklaşık ${pay} dinar.</p>${sizeNote(J, n)}</section></div>
+<section><h3>Taktikler</h3><p class="dim">Önce grubu numarasıyla seç (0 hepsi), sonra emrin tuşlarına bas. Askerin grubunu oyundaki birlik ekranından değiştirirsin.</p><div class="tacs">${TACTICS[S.job].map(t => tactic(t, n, pick ? parts : v.has)).join('')}</div><p class="dim" style="margin-top:14px">Oyuncu deneyimleri: ${TSRC.map(([n, u]) => `<a href="https://steamcommunity.com/app/${u}" target="_blank" rel="noopener noreferrer">${n}</a>`).join(', ')}</p></section>`;
+}
 
 const wikiTabs = [['relations', 'İlişkiler'], ['items', 'Eşyalar'], ['guides', 'Rehberler']];
 const wikiGroups = [['all', 'Tümü'], ['lords', 'Lordlar'], ['kingdoms', 'Krallıklar'], ['places', 'Yerleşimler']];
@@ -632,5 +746,7 @@ for (const [event, fields] of [['input', {'wiki-query': 'query'}], ['change', {'
   });
 }
 
+// older versions opened with a sample team; drop it once
+if(!S.z){if(PRESET['Talimcili kadro'].every(inn))S.sel=S.sel.filter(i=>!PRESET['Talimcili kadro'].includes(i));S.z=1}
 if(LV)applySave();draw();
 </script></body></html>
