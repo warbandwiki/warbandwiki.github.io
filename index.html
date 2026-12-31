@@ -17,7 +17,13 @@ select,input[type=number]{background:#fff;border:1px solid #84979a;border-radius
 .wiki-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.wiki-tabs button{padding:6px 12px;border:1px solid var(--line);border-radius:8px}.wiki-tabs button:hover{background:var(--soft)}.wiki-tabs button[aria-pressed=true]{background:var(--ink);color:#fff;font-weight:650}.hd{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:12px}.hd h2{margin:0}.hd input{flex:1;min-width:140px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;max-width:320px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}.gal button{background:var(--soft);border-radius:10px;padding:8px 12px 12px;line-height:1.35;text-align:left;display:flex;flex-direction:column}.gal button:hover{background:var(--sel)}.gal [aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--ink)}.gal img,.nopic{display:block;width:100%;height:118px;object-fit:contain;margin-bottom:6px}.gal span{color:var(--dim);font-size:14px}.gal .ok{color:var(--ok);font-weight:600}.shelf.open{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}#item{max-height:calc(100vh - 130px);overflow:auto}#item .x{float:right}#item .big img{width:170px;height:170px;object-fit:contain;display:block;margin:auto}#item thead img{width:84px;height:84px;object-fit:contain;display:block;margin-left:auto}#item thead td{vertical-align:bottom;color:var(--fg)}#item thead .nopic{height:84px}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px}.cols h3{margin-bottom:6px}.cols p+p{margin-top:8px}.cols p{line-height:1.75}.spot{white-space:nowrap}.names{columns:2;gap:20px;list-style:none;padding:0;margin:0}.names li{padding:2px 0;break-inside:avoid}.tips{margin:0;padding-left:20px;display:grid;gap:10px;max-width:80ch}
-@media(max-width:1180px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf.open{grid-template-columns:minmax(0,1fr) 280px}}@media(max-width:900px){.hd input{flex-basis:100%;max-width:none;order:1}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}.shelf.open{grid-template-columns:minmax(0,1fr)}#item{position:fixed;z-index:6;left:8px;right:8px;top:auto;bottom:64px;max-height:62vh;box-shadow:0 0 30px #0006}}
+.rpills{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.rpills button{padding:5px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:14px}.rpills button:hover{background:var(--soft)}.rpills button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:600}.rpills small{opacity:.75;margin-left:5px}
+.rhl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 16px}.rbox{background:var(--soft);border-radius:10px;padding:12px 14px}.rbox h3{font-size:13px;text-transform:uppercase;letter-spacing:.03em;color:var(--dim);margin-bottom:8px}.rchips{display:flex;flex-wrap:wrap;gap:6px}.rchip{display:inline-flex;align-items:center;gap:5px;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:3px 9px;font-size:14px}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}.rcard{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fff}.rcard-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.rcard-h h3{margin:0;font-size:16px}.rcard-sub{font-size:13px;color:var(--dim);margin:10px 0 4px;font-weight:600}
+.rlist{columns:auto!important;display:grid;gap:2px}.rrow{display:grid;grid-template-columns:minmax(0,1fr) 72px 42px;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--soft);font-size:15px}.rrow.nov{grid-template-columns:1fr}.rrow:last-child{border-bottom:0}.rrow .rnum{text-align:right}
+.rbar{height:6px;border-radius:3px;background:var(--soft);position:relative;overflow:hidden;display:block}.rbar:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:#b8c4bc}.rbar i{position:absolute;top:0;bottom:0;border-radius:3px}.rbar i.pos{left:50%;background:var(--ok)}.rbar i.neg{right:50%;background:var(--bad)}
+.rfold{border:0;padding-top:6px;margin-top:4px}.rfold summary{font-size:14px;font-weight:500;color:var(--dim);text-decoration:underline;text-underline-offset:2px}.rfold .rlist{margin-top:6px}
+@media(max-width:1180px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf.open{grid-template-columns:minmax(0,1fr) 280px}}@media(max-width:900px){.hd input{flex-basis:100%;max-width:none;order:1}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.cols,.rhl,.rgrid{grid-template-columns:minmax(0,1fr)}.shelf.open{grid-template-columns:minmax(0,1fr)}#item{position:fixed;z-index:6;left:8px;right:8px;top:auto;bottom:64px;max-height:62vh;box-shadow:0 0 30px #0006}}
 #army:empty{display:none}#army:empty+*{margin-top:0!important}.tops,.tacs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px;align-items:start}.tops h3{margin-bottom:6px}.tacs{margin-top:12px}[data-v=army] .nd[aria-current=true]{box-shadow:none}.size{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:18px 0 22px}.armies{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px;align-items:start}.armies>section>*+*{margin-top:12px}.mark{font-size:26px;font-weight:700;line-height:1.2}.mid{color:#8a5a00}.mix{display:flex;gap:2px;height:16px;border-radius:8px;overflow:hidden}.mp{background:#17323a}.ma{background:#3b8a73}.ms{background:#c98a1c}.mixkey{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:6px!important}.mixkey i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}.todo2{border-top:1px solid var(--line);padding-top:12px}.todo2 li{padding:4px 0}.you .todo2 li{display:block}.tac{padding:14px 0}.tac summary small{margin-left:14px;font-size:14px;font-weight:600}.tac summary .dim{font-weight:400}.steps{margin:12px 0 0;padding-left:22px;display:grid;gap:8px}kbd{font:600 13px/1 inherit;font-family:inherit;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:2px 6px;background:#fff;white-space:nowrap}@media(max-width:900px){.tops,.tacs{grid-template-columns:minmax(0,1fr)}.armies{grid-template-columns:minmax(0,1fr)}.tac summary small{display:block;margin-left:0}}.why{color:var(--ok);font-weight:600}.tcard{position:sticky;top:0;background:var(--soft);border-radius:12px;padding:18px 20px}.tcard>*+*{margin-top:12px}.tcard h2{font-size:24px}.troop-model{display:block;width:100%;height:200px;object-fit:contain}.bar{display:grid;grid-template-columns:104px 1fr 62px;gap:10px;align-items:center;padding:3px 0}.bar i{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i:before{content:"";display:block;height:100%;width:var(--w);background:var(--ink)}.next{display:flex;gap:10px;align-items:center;width:100%;padding:6px;border-radius:8px;background:var(--bg);line-height:1.35}.next+.next{margin-top:6px}.next img{width:52px;height:56px;object-fit:contain}.next b{display:block;font-weight:600}.next small{font-size:14px;color:var(--dim)}.more{padding-top:22px;border-top:1px solid var(--line)}
 @media(max-width:1299px){.troops{grid-template-columns:minmax(0,1fr)}.tcard{position:static}}@media(max-width:900px){#army .strip{flex-wrap:nowrap;overflow-x:auto}}
 #me{display:flex;flex-wrap:wrap;gap:2px 28px;padding:9px 20px;background:var(--soft);border-bottom:1px solid var(--line)}#me:empty{padding:0;border:0}#me .lnk{margin-left:auto}
@@ -228,6 +234,7 @@ const englishText = {
   "Ağır zırh, kalkan ve tek elli silah.": "Heavy armor, shield, and single-handed weapon.",
   "Ağırlık": "Weight",
   "Bacak zırhı": "Leg armour",
+  "Barışta": "At peace",
   "Bağlı değil": "Disconnected",
   "Bağımsız": "Independent",
   "Baş doktor": "Chief surgeon",
@@ -292,11 +299,14 @@ const englishText = {
   "Dinar": "Denars",
   "Diğer asker": "Other troop",
   "Diğer yoldaşlar": "Other companions",
+  "Dost (+)": "Friendly (+)",
   "Durumunu gör": "Check status",
   "Duvara yayılma, herkesi merdiven başında topla.": "Concentrate your troops at the top of the ladder.",
   "Duvardaki okçular azalana kadar bekle.": "Wait until the archers on the wall dwindle.",
   "Duvarı görecek kadar yaklaşsınlar.": "Approach until they can see the wall.",
   "Dövüşte zayıf, ama yaralı bakımını devralabilir.": "Weak in combat, but can take over wound treatment.",
+  "Düşman (−)": "Hostile (−)",
+  "Düşman / Dikkat": "Hostile / Watch",
   "Düşman atlı okçuysa. Süvarin peşlerinden dağılır.": "Against horse archers, your cavalry may scatter while chasing them.",
   "Düşman onlara doğru gelsin.": "Let the enemy come to them.",
   "Düşman piyadene çarpınca yandan gir.": "Strike from the flank when infantry meets the enemy.",
@@ -319,6 +329,7 @@ const englishText = {
   "En güçlü piyade burada. Kuşatma için en iyi tercih. Atlısı yok, açık arazide süvariye dikkat et.": "Strongest infantry here. Best choice for sieges. No cavalry, so beware of mounted foes in open fields.",
   "En güçlüden": "Strongest first",
   "En hızlısı": "The fastest",
+  "En iyi ilişkilerin": "Best relations",
   "En iyiler": "Top troops",
   "En iyisi solda.": "Ranked strongest first.",
   "En ucuzu": "Cheapest",
@@ -464,6 +475,7 @@ const englishText = {
   "Konular": "Topics",
   "Kopyalanamadı, yolu elle seç": "Copy failed, select path manually",
   "Kopyalandı": "Copied",
+  "Krallık": "Kingdom",
   "Krallıklar": "Kingdoms",
   "Krallığa katılmak": "Join a Kingdom",
   "Krallığı olmayanlar": "Unaffiliated lords",
@@ -595,6 +607,7 @@ const englishText = {
   "Planındaki": "in your plan",
   "Planındakiler": "Planned companions",
   "Planınla, günde": "With your plan, per day",
+  "Puanı olanlar": "Non-zero",
   "Puanlar kaydını bağlayınca görünür.": "Connect a save to see relation scores.",
   "Puanları": "Skill points",
   "Refah": "Prosperity",
@@ -615,6 +628,7 @@ const englishText = {
   "Savaşarak yaklaşık": "Fighting for approx.",
   "Savaşlar": "Wars",
   "Savaşta": "In battle",
+  "Savaşta:": "At war with:",
   "Savaşçı": "Warrior",
   "Savaşçı eksiğin varsa ve Firentis ile Alayen’i almayacaksan al.": "Take him if you're short on warriors and aren't taking Firentis or Alayen.",
   "Savaşçı, ikinci talimci": "Warrior, second trainer",
@@ -694,6 +708,7 @@ const englishText = {
   "Ticaret yeteneğinin her puanı alış satıştaki kaybını %5 azaltır. Yoldaşlarından biri öğrensin.": "Each point in Trade reduces buy/sell loss by 5%. Have one of your companions learn it.",
   "Toplam": "Total",
   "Tüm harita": "Full map",
+  "Tümü": "All",
   "Ucuz bir savaşçı lazımsa ve Borcha ile Artimenner kadronda yoksa al.": "Need a cheap fighter and Borcha and Artimenner aren't in the party? Take them.",
   "Ucuz sekizli": "Budget party of eight",
   "Ucuz, haftada": "Cheap, per week",
@@ -811,6 +826,8 @@ const englishText = {
   "duvardakileri vurur": "shoot defenders on the walls",
   "düşmanı yandan vurur": "strikes the enemy from the flank",
   "düşük": "low",
+  "nötr (0) lordu göster": "neutral (0) lords",
+  "nötr (0) yeri göster": "neutral (0) places",
   "düşük seviyeli": "below the trainer's level",
   "ekipten çıkar.": "kick from the team.",
   "en dayanıklı": "most durable",
@@ -1611,7 +1628,7 @@ ${v.up || v.more ? L`<div class="todo2"><h3>Şimdi ne yap?</h3><ul>${v.more ? L`
 /* Wiki: pictured equipment, relations per nation, and short guides.
    Item pictures (D.IP) are drawn as an inventory slot shows them; D.IK maps an item to its picture. */
 const ITEMT = [[2, L('Tek elli silah')], [3, L('Çift elli silah')], [4, L('Uzun saplı silah')], [8, L('Yay')], [9, L('Arbalet')], [10, L('Fırlatma')], [5, L('Ok')], [6, L('Cıvata')], [7, L('Kalkan')], [12, L('Başlık')], [13, L('Zırh')], [14, L('Çizme')], [15, L('Eldiven')], [1, L('At')]];
-const wiki = { tab: 'i2', query: '', sort: 'best', pick: [], more: false };
+const wiki = { tab: 'i2', query: '', sort: 'best', rel: 'nz', pick: [], more: false };
 const wikiMatch = n => n.toLocaleLowerCase(language).includes(wiki.query.trim().toLocaleLowerCase(language));
 const wikiLink = (tab, label) => `<button class="lnk" data-wiki="${tab}">${label}</button>`;
 const itemPic = i => D.IP[D.IK[i]] ? `<img loading="lazy" decoding="async" src="${D.IP[D.IK[i]]}" alt="">` : '<span class="nopic"></span>';
@@ -1650,16 +1667,67 @@ function wikiItems(t) {
   return `<div class="shelf ${wiki.pick.length ? 'open' : ''}"><div class="gal">${l.map(x => { const w = twin(x), on = wearers(x.i); return L`<button data-item="${x.i}" aria-pressed="${wiki.pick.includes(x.i)}">${itemPic(x.i)}<b>${x.n}</b><span>${cardLine(x)}</span><span>${x.price} dinar</span>${w.length > 1 ? L`<span>Çeşit ${w.indexOf(x) + 1}/${w.length}</span>` : ''}${on.length ? L`<span class="ok">${on.map(esc).join(', ')} kullanıyor</span>` : ''}</button>` }).join('') || L('<p>Sonuç yok.</p>')}</div>${itemPanel()}</div>`;
 }
 
-const score = v => v == null ? '' : ` <span class="${v < 0 ? 'bad' : v > 0 ? 'ok' : 'dim'}">${v > 0 ? '+' : ''}${v}</span>`;
-const byNation = f => `<div class="cols">${D.G.slice(0, 6).map((g, i) => [g, f(i)]).filter(([, h]) => h).map(([g, h], i) => `<section><h3>${flag(D.G.indexOf(g) + 15)}${g}</h3>${h}</section>`).join('') || L('<p>Sonuç yok.</p>')}</div>`;
+const score = v => v == null ? '' : `<span class="${v < 0 ? 'bad' : v > 0 ? 'ok' : 'dim'}">${v > 0 ? '+' : ''}${v}</span>`;
+const relBar = v => `<span class="rbar">${v ? `<i class="${v > 0 ? 'pos' : 'neg'}" style="width:${Math.min(50, Math.max(4, Math.abs(v) * 1.4)).toFixed(1)}%"></i>` : ''}</span>`;
+const relMode = items => !LV || wiki.query.trim() ? 'all' : wiki.rel === 'nz' && !items.some(x => x.r) ? 'all' : wiki.rel;
+function relFilters(items) {
+  if (!LV || wiki.query.trim()) return '';
+  const nz = items.filter(x => x.r).length, pos = items.filter(x => x.r > 0).length, neg = items.filter(x => x.r < 0).length, cur = relMode(items);
+  return `<div class="rpills">${[['nz', L('Puanı olanlar'), nz], ['pos', L('Dost (+)'), pos], ['neg', L('Düşman (−)'), neg], ['all', L('Tümü'), items.length]]
+    .map(([k, n, c]) => `<button data-rf="${k}" aria-pressed="${cur === k}">${n}<small>${c}</small></button>`).join('')}</div>`;
+}
+function relHighlights(items) {
+  if (!LV || wiki.query.trim()) return '';
+  const pos = items.filter(x => x.r > 0).sort((a, b) => b.r - a.r).slice(0, 5);
+  const neg = items.filter(x => x.r < 0).sort((a, b) => a.r - b.r).slice(0, 5);
+  if (!pos.length && !neg.length) return '';
+  const box = (title, list) => `<div class="rbox"><h3>${title}</h3><div class="rchips">${list.length ? list.map(x => `<span class="rchip">${flag(x.f)}${x.label} ${score(x.r)}</span>`).join('') : `<span class="dim">${L('Henüz yok.')}</span>`}</div></div>`;
+  return `<div class="rhl">${box(L('En iyi ilişkilerin'), pos)}${box(L('Düşman / Dikkat'), neg)}</div>`;
+}
+function relRows(items, mode, foldLabel) {
+  const sorted = [...items].sort((a, b) => (b.r ?? 0) - (a.r ?? 0) || a.n.localeCompare(b.n, language));
+  const row = x => `<li class="rrow${LV ? '' : ' nov'}${x.cls ? ' ' + x.cls : ''}"><span>${x.label}</span>${LV ? `${relBar(x.r)}<span class="rnum">${score(x.r)}</span>` : ''}</li>`;
+  if (mode === 'pos') { const l = sorted.filter(x => x.r > 0); return l.length ? `<ul class="names rlist">${l.map(row).join('')}</ul>` : ''; }
+  if (mode === 'neg') { const l = sorted.filter(x => x.r < 0); return l.length ? `<ul class="names rlist">${l.map(row).join('')}</ul>` : ''; }
+  if (mode === 'nz') {
+    const scored = sorted.filter(x => x.r), neutral = sorted.filter(x => !x.r);
+    return (scored.length ? `<ul class="names rlist">${scored.map(row).join('')}</ul>` : '') +
+      (neutral.length ? `<details class="rfold"><summary>+ ${neutral.length} ${foldLabel}</summary><ul class="names rlist">${neutral.map(row).join('')}</ul></details>` : '');
+  }
+  return sorted.length ? `<ul class="names rlist">${sorted.map(row).join('')}</ul>` : '';
+}
+const relCards = cards => cards.length ? `<div class="rgrid">${cards.join('')}</div>` : L('<p>Sonuç yok.</p>');
 const REL = {
   lords() {
-    const live = new Map(LV?.lords.map(l => [l.i, l])), all = Object.entries(D.WR).map(([id, [n, f]]) => ({ n, f: live.get(+id)?.f ?? f + 15, r: live.get(+id)?.rel })).filter(x => wikiMatch(x.n)), rest = all.filter(x => x.f < 15 || x.f > 20);
-    const list = l => `<ul class="names">${l.sort((a, b) => (b.r ?? 0) - (a.r ?? 0) || a.n.localeCompare(b.n, 'tr')).map(x => `<li>${esc(x.n)}${score(x.r)}</li>`).join('')}</ul>`;
-    return byNation(i => { const l = all.filter(x => x.f === i + 15); return l.length ? list(l) : '' }) + (rest.length ? L`<h3>Krallığı olmayanlar</h3>${list(rest)}` : '');
+    const live = new Map(LV?.lords.map(l => [l.i, l]));
+    const all = Object.entries(D.WR).map(([id, [n, f]]) => ({ n, label: esc(n), f: live.get(+id)?.f ?? f + 15, r: live.get(+id)?.rel ?? (LV ? 0 : null) })).filter(x => wikiMatch(x.n));
+    const mode = relMode(all), rest = all.filter(x => x.f < 15 || x.f > 20);
+    const cards = D.G.slice(0, 6).map((g, i) => {
+      const h = relRows(all.filter(x => x.f === i + 15), mode, L('nötr (0) lordu göster'));
+      return h ? `<section class="rcard"><div class="rcard-h"><h3>${flag(i + 15)}${g}</h3>${LV ? `<span class="dim">${L('Krallık')} ${score(LV.fac[i].rel)}</span>` : ''}</div>${h}</section>` : '';
+    }).filter(Boolean);
+    const extraCard = rest.length ? (() => { const h = relRows(rest, mode, L('nötr (0) lordu göster')); return h ? `<section class="rcard"><div class="rcard-h"><h3>${L('Krallığı olmayanlar')}</h3></div>${h}</section>` : ''; })() : '';
+    return relFilters(all) + relHighlights(all) + relCards([...cards, ...(extraCard ? [extraCard] : [])]);
   },
-  kingdoms: () => byNation(i => wikiMatch(D.G[i]) ? `<p>${LV ? L`Seninle ilişkisi${score(LV.fac[i].rel)}` : NOTE[i]}</p>` : ''),
-  places: () => byNation(i => [0, 2].map(t => { const l = D.P.flatMap((p, j) => p.t === t && owner(j) === i + 15 && wikiMatch(p.n) ? [`<span class="spot">${goto(j)}${LV ? score(LV.pl[j].rel) : ''}</span>`] : []); return l.length ? `<p><b>${t ? L('Köyler') : L('Şehirler')}:</b> ${l.join(', ')}</p>` : '' }).join('')),
+  kingdoms() {
+    const cards = D.G.slice(0, 6).map((g, i) => {
+      if (!wikiMatch(g)) return '';
+      const rel = LV ? LV.fac[i].rel : null;
+      const foes = LV ? LV.fac[i].war.map(w => `${flag(w)}${w === 14 ? L('sen') : fname(w)}`) : [];
+      return `<section class="rcard"><div class="rcard-h"><h3>${flag(i + 15)}${g}</h3>${LV ? score(rel) : ''}</div>${LV ? `${relBar(rel)}<p class="dim" style="margin-top:8px">${foes.length ? `${L('Savaşta:')} ${foes.join(', ')}` : L('Barışta')}</p>` : `<p>${NOTE[i]}</p>`}</section>`;
+    }).filter(Boolean);
+    return relCards(cards);
+  },
+  places() {
+    const all = D.P.flatMap((p, j) => (p.t === 0 || p.t === 2) && wikiMatch(p.n) ? [{ n: p.n, label: goto(j), f: owner(j), t: p.t, r: LV ? LV.pl[j].rel : null, cls: 'spot' }] : []);
+    const mode = relMode(all);
+    const cards = D.G.slice(0, 6).map((g, i) => {
+      const part = (t, title) => { const h = relRows(all.filter(x => x.f === i + 15 && x.t === t), mode, L('nötr (0) yeri göster')); return h ? `<div class="rcard-sub">${title}</div>${h}` : ''; };
+      const body = part(0, L('Şehirler')) + part(2, L('Köyler'));
+      return body ? `<section class="rcard"><div class="rcard-h"><h3>${flag(i + 15)}${g}</h3>${LV ? `<span class="dim">${L('Krallık')} ${score(LV.fac[i].rel)}</span>` : ''}</div>${body}</section>` : '';
+    }).filter(Boolean);
+    return relFilters(all) + relHighlights(all) + relCards(cards);
+  },
 };
 const RELT = { lords: [L('Lordlar'), L('Bir lordun görevini yapınca ya da savaşına yardım edince ilişkin artar.')], kingdoms: [L('Krallıklar'), L('İlişkin eksiye düşen krallık sana düşman olur. Lordlarından biriyle barış konuşabilirsin.')], places: [L('Şehir ve köyler'), L('Şehirde lonca başkanının, köyde ihtiyarın görevini yap. Köyle ilişkin arttıkça daha çok ve daha iyi gönüllü çıkar.')] };
 
@@ -1699,6 +1767,7 @@ const wikiOpen = t => { Object.assign(wiki, { tab: t, query: '', pick: [], more:
 const wikiRefresh = () => $('#wiki-results').innerHTML = wikiBody();
 function wikiClick(d) {
   if (d.wiki) { wikiOpen({ relations: 'lords', items: 'i2' }[d.wiki] || d.wiki); return true }
+  if (d.rf) { wiki.rel = d.rf; wikiRefresh(); return true }
   if (d.icmp) wiki.more = true; else if (d.iclose) Object.assign(wiki, { pick: [], more: false });
   else if (d.item != null) {
     const i = +d.item;
